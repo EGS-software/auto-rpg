@@ -19,7 +19,7 @@ def iniciar_rpg():
         if escolha == '1':
             print("\n--- ROLANDO ATAQUE ---")
             modificador = int(input("Qual o seu modificador de atributo (ex: Força ou Destreza)? "))
-            proficiencia = int(input("Qual o seu bônus de proficiência? "))
+            proficiencia = int(input("Qual o seu bônus de proficiência? --"))
             
             dado = random.randint(1, 20)
             
